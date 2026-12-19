@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main() {
+    char name[] = {"s.dhakshmitha"};
+    char rollno[] = {"25G01A3231"};
+    char mobileno[] = {"8008993791"};
+    char clgname[] = {"svpcet"};
+    int age=18;
+    int marks = 90;
+    
+printf("studentname:%s\n",name);
+    printf("rollno:%s\n",rollno);
+    printf("mobileno:%s\n",mobileno);
+    printf("clgname:%s\n",clgname);
+    printf("age:%d\n",age);
+    printf("marks:%d\n",marks);
+}
