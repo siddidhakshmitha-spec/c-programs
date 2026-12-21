@@ -1,0 +1,51 @@
+                               EQUAL OF TWO NUMBERS
+
+#include<stdio.h>
+int main() {
+    int Number1,Number2;
+    scanf("%d %d",&Number1,&Number2);
+    if(Number1==Number2)
+    {
+        printf("Number1 and Number2 is equal");
+    }
+    else 
+    {
+        printf("Number1 and Number2 is not equal");
+    }
+}
+
+
+
+                                    EVEN OR ODD
+#include<stdio.h>
+int main() {
+    int value;
+    scanf("%d",&value);
+    if(value%2==0)
+    {
+        printf("%d is an even integer",value);
+    }
+    else {
+        printf("%d is an odd integer",value);
+    }
+}
+
+
+
+
+
+
+                                         poitive or negative
+#include<stdio.h>
+int main() {
+    int value;
+    scanf("%d",&value);
+    if(value>=0)
+    {
+        printf("%d is an positive number",value);
+    }
+    else {
+        printf("%d is an negative number",value);
+    }
+    return 0;
+}
