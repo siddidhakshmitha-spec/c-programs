@@ -1,0 +1,92 @@
+
+
+                                                                printing numbers usingfor loop
+
+#include <stdio.h>
+
+int main()
+{
+    int i;
+    for(i=1;i<=10;i++) {
+    printf("%d\n",i);
+}
+    return 0;
+}
+
+
+
+                                                                  Even numbers using for loop
+#include <stdio.h>
+
+int main()
+{
+    int i;
+    int n;
+    printf("How many number u want:");
+    scanf("%d",&n);
+    for(i=0;i<=n;i++) {
+        if(i%2==0) 
+        printf("%d\n",i);
+    }
+    return 0;
+}  
+
+
+                                                          sum of the natural numbers
+
+#include <stdio.h>
+
+int main()
+{
+    int i;
+     int sum=0;
+     printf("The first 10 numbers is:");
+    for(i=0; i<=10; i++){
+        printf("%d ",i);
+        sum=sum + i;
+    }
+    
+          printf("\nthe sum is:%d",sum);
+    return 0;
+}
+
+
+
+                                                            
+                                                                               odd numbers using for loop
+#include <stdio.h>
+
+int main()
+{
+    int i;
+    int n;
+    printf("How many number u want:");
+    scanf("%d",&n);
+    for(i=0;i<=n;i++) {
+        if(i%2!=0) 
+        printf("%d\n",i);
+    }
+    return 0;
+}
+
+
+                                                                           count of whole number
+#include <stdio.h>
+
+int main()
+{
+    int i;
+     int count=0;
+     printf("The first 10 numbers is:");
+    for(i=0; i<=9; i++){
+        printf("%d ",i);
+        count=i+1;
+    }
+    
+          printf("\nthe sum is:%d",count);
+    return 0;
+}
+
+
+
+
