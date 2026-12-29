@@ -1,0 +1,129 @@
+                                         //Banking applications
+#include<stdio.h>
+int amount=1000;
+void entry(){
+    printf("....welcome to SBI bank.... \n");
+}
+void deposit( int money){
+    amount=amount+money;
+    printf("deposit successfull %d \n",amount);
+}
+void withdraw(int money){
+    amount=amount-money;
+    printf("withdraw successfull %d \n",amount);
+}
+int balance(){
+    return amount;
+}
+void close(){
+    printf("thanks for chosing SBI !!! visit again");
+}
+int main(){
+    entry();
+    deposit(200);
+    withdraw(500);
+    balance();
+    close();
+}
+
+
+
+
+                                                                     //sum of arrays using functions
+#include<stdio.h>
+int printing(int n)
+{
+    int sum=0;
+    
+    
+    int arr[n];
+        for(int i=0;i<n;i++) {
+        printf("elements-%d:",i);
+        scanf("%d",&arr[i]);
+    }
+    for(int i=0;i<n;i++) {
+         sum = arr[i]+sum;
+    }
+    printf("%d",sum);
+}
+int main() {
+        int n;
+        printf("Input the number of elements to be stored in the array:");
+        scanf("%d",&n);
+        printing(n);
+    return 0;
+    }
+
+
+
+
+                                                                    //count of duplicates
+#include<stdio.h>
+int duplicate(int n){
+    int a[n], count;
+    for(int i=0;i<n;i++){
+        printf("element-%d: ",i);
+        scanf("%d",&a[i]);
+    }
+        for(int i=0;i<n;i++) {
+            if(a[i]==a[i+1])
+        count=count+1;
+    }
+    
+    printf("total number of duplicates: %d", count);
+}
+int main(){
+    
+    int n;
+    printf("input the number of elements to be stored:");
+    scanf("%d",&n);
+    
+    
+    duplicate(n);
+}
+
+
+
+                                                              //even and odd using functions
+#include <stdio.h>
+int main(){
+    int a[10]={1,2,3,4,5,6,7,8,9};
+    for(int i=0;i<10;i++){
+        printf("%d ",i);
+    }
+    printf("\n");
+    printf("even numbers:");
+    for(int i=0;i<=10;i++){
+        if(i%2==0){
+            printf("%d ",i);
+    }
+    }
+    printf("\n");
+    printf("odd number:");
+    for(int i=0;i<10;i++){
+        if(i%2!=0){
+        printf("%d ",i);
+    }
+    }
+  return 0;
+}
+
+
+
+                                                                                  //maximum numbers using functions
+#include <stdio.h>
+double  values(double a,double b,double c ){
+    if(a>b&&a>c){
+        printf(" a is maximum:%lf",a);
+    }
+    else if(b>a&&b>c){
+        printf(" b is maximum:%lf",b);
+    }
+    else if(c>a&&c>b){
+        printf(" c is maximum:%lf",c);
+    }
+}
+int main()
+{
+    values(5.1234780,3.7890020,5.2050078);
+}
