@@ -1,0 +1,26 @@
+                                 //textcode
+#include <stdio.h>
+
+int main()
+{
+int total_papers,i,j,left_visible,right_visible,page,n=100,pages,left_paper,right_paper;
+printf("total number of pages:");
+scanf("%d",&total_papers);
+for(i=0;i<total_papers;i++){
+   page=total_papers*2;
+}
+printf("turn:%d\n",page);
+   left_visible=page-2;
+   printf("left page is %d\n",left_visible);
+   right_visible=page-1;
+   printf("right page is %d\n",right_visible);
+for(j=total_papers;j>0;j--){
+   pages=n-total_papers*2;
+}
+printf("turn:%d\n",pages);
+   left_paper=pages+3;
+   printf("left page is %d\n",left_paper);
+   right_paper=pages+2 ;
+   printf("right page is %d\n",right_paper);
+return 0;
+}
