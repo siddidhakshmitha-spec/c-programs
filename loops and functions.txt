@@ -1,0 +1,171 @@
+                                                               //product using whie loop
+#include <stdio.h>
+
+int main()
+{
+    int i=1;    
+    int n;
+    printf("current number:");
+    scanf("%d",&n);
+    long long product = 1;   
+    while(i<=n) {
+    product=product*i;
+   i++;
+    }
+    printf("%lld",product);
+
+    return 0;
+}
+
+
+
+                                                                         //multiplication using loop
+#include <stdio.h>
+
+int main()
+{
+    int i;
+    int n;
+    printf("enter the number:");
+    scanf("%d",&i);
+      for(n=1;n<=10;n++){
+        printf("%d X %d = %d",i,n,i*n);
+        printf("\n");
+    }
+    return 0;
+}
+
+
+
+                                                                                    //multiplication using while loop
+#include <stdio.h>
+
+int main()
+{
+    int i;
+    int n=1;
+    printf("enter the number:");
+    scanf("%d",&i);
+      while(n<=10){
+        printf("%d X %d = %d",i,n,i*n);
+        printf("\n");
+        n++;
+    }
+    return 0;
+}
+
+
+
+
+                                                                                  //seletion placement of branches which has highest placement
+#include <stdio.h>
+
+int main()
+{ 
+    int cse;
+    printf("Enter the o of students placed in CSE:");
+    scanf("%d",&cse);
+    int ece;
+     printf("Enter the o of students placed in ECE:");
+    scanf("%d",&ece);
+    int mech;
+    printf("Enter the of students placed in MECH:");
+    scanf("%d",&mech);
+    if(cse<0 || ece<0 || mech<0) {
+        printf("Input is invalid");
+    }
+    else if(cse>ece && cse>mech) {
+        printf("Highest placements:\nCSE");
+    }
+    else if(ece>cse && ece>mech){
+        printf("Highest placement:\nECE");
+    }
+    else if(mech>cse && mech>ece) {
+        printf("Highest placement:\nMECH");
+    }
+    else if(cse==ece && cse!=mech){
+        printf("Highest placements:\nCSE\nECE");
+    }
+    else if(ece==mech && ece!=cse) {
+        printf("Highest placements:\nECE\nMECH");
+    }
+    else if(mech==cse && mech!=ece ) {
+        printf("Highest placements:\nMECH\nCSE");
+    }
+    else {
+        printf("none of the department has got highest placement");
+    }
+    
+      return 0;
+}
+
+
+
+
+
+                                                                               //product of three numbers using functions
+#include <stdio.h>
+int product_of_3numbers(int a,int b,int c) {
+    return a*b*c;
+}
+
+int main()
+{
+     int threenumbers=product_of_3numbers(10,20,30);
+    printf("%d",threenumbers);
+    return 0;
+}
+
+
+
+                                                                                      //characters
+#include <stdio.h>
+void alphabets() {
+for(char a='A';a<='Z';a++) {
+printf("%c ",a);
+}
+}
+
+void main()
+{
+    alphabets();
+
+    
+}
+
+
+                                                                                            //multiplication using do-while
+#include <stdio.h>
+
+int main()
+{
+    int i;
+    int n=1;
+    
+    printf("enter the number:");
+    scanf("%d",&i);
+
+      do{
+          printf("%d X %d = %d",i,n,i*n);
+        printf("\n"); 
+        n++;
+       }
+    while(n<=10);
+return 0;
+}
+
+
+
+                                                                                              //
+
+
+
+
+
+
+
+
+
+
+
+ 
